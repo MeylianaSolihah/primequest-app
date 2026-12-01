@@ -1,0 +1,6 @@
+{
+  "appId": "id.ac.untirta.primequest",
+  "appName": "PrimeQuest",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
