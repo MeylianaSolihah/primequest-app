@@ -2110,55 +2110,272 @@ span {
     font-size: 8px;
   }
 }
-/* ===== PRIMEQUEST PASTEL COLOR FIX ===== */
+/* ===== PRIMEQUEST FULL PASTEL OVERRIDE ===== */
 
-/* Warna dasar laut */
+/* LATAR UTAMA */
+body,
+.game-shell {
+    background: #f7f4e9 !important;
+    color: #52645b !important;
+}
+
+/* HEADER */
+.game-topbar {
+    background: #fffaf0 !important;
+    border-bottom: 2px solid #dce8d8 !important;
+}
+
+.game-brand,
+.game-brand strong {
+    color: #52645b !important;
+}
+
+.game-brand small {
+    color: #8a9e91 !important;
+}
+
+/* AREA PETA */
 .island-map,
 .rpg-island-map {
     background: linear-gradient(
         135deg,
-        #bdeee5 0%,
-        #d8f4ec 45%,
-        #c8eaf5 100%
+        #bdeee5,
+        #d8f4ec 48%,
+        #c8eaf5
     ) !important;
+    border-color: #fffaf0 !important;
 }
 
-/* Pulau level 1 - Mint */
+/* PULAU */
+.island-node,
 .island-node.island-1 {
     background: linear-gradient(145deg, #d8f3dc, #a8dfc1) !important;
 }
 
-/* Pulau level 2 - Peach */
 .island-node.island-2 {
     background: linear-gradient(145deg, #ffe1cf, #ffc5a8) !important;
 }
 
-/* Pulau level 3 - Butter yellow */
 .island-node.island-3 {
     background: linear-gradient(145deg, #fff3bd, #f8df87) !important;
 }
 
-/* Pulau level 4 - Baby blue */
 .island-node.island-4 {
     background: linear-gradient(145deg, #d7efff, #a9d9f5) !important;
 }
 
-/* Pulau level 5 - Soft green */
 .island-node.island-5 {
     background: linear-gradient(145deg, #e2f0c8, #c4dfa0) !important;
 }
 
-/* Pulau level 6 - Cream */
 .island-node.island-6 {
     background: linear-gradient(145deg, #fff0d5, #f5d6a6) !important;
 }
 
-/* Teks tetap jelas */
-.island-node {
+/* STATUS SELESAI DAN TERKUNCI */
+.island-node.completed {
+    background: linear-gradient(145deg, #fff3bd, #f8df87) !important;
+}
+
+.island-node.locked {
+    background: linear-gradient(145deg, #e4e9e5, #cbd8d0) !important;
+    filter: none !important;
+}
+
+/* TEKS DAN LABEL */
+.island-node,
+.island-name {
     color: #52645b !important;
 }
 
-/* Hilangkan nuansa ungu pada dekorasi */
+.island-status {
+    background: #fffdf5 !important;
+    color: #62796b !important;
+}
+
+.island-number {
+    background: #fffaf0 !important;
+    color: #62796b !important;
+}
+
+/* DEKORASI */
+.map-sun {
+    background: #ffe9a9 !important;
+}
+
+.map-cloud {
+    color: #fffdf5 !important;
+}
+
 .map-water-label {
     color: #5d9e9b !important;
 }
+
+/* PANEL STATUS PETA */
+.world-status-bar span,
+.rpg-tool-panel {
+    background: #fffaf0 !important;
+    border-color: #dce8d8 !important;
+    color: #62796b !important;
+}
+
+.rpg-tool-panel h3 {
+    color: #62796b !important;
+}
+
+/* JUDUL HALAMAN PETA */
+.rpg-page-heading h1 {
+    color: #52645b !important;
+    text-shadow: none !important;
+}
+
+.rpg-page-heading p {
+    color: #82968a !important;
+}
+
+/* =================================
+   PRIMEQUEST - FULL PASTEL THEME
+   ================================= */
+
+/* WARNA DASAR */
+:root {
+  --rpg-night: #f7f5e9;
+  --rpg-purple: #e5eee5;
+  --rpg-purple-light: #d8eee5;
+  --rpg-gold: #f5d98e;
+  --rpg-cream: #fffdf5;
+}
+
+/* LATAR APLIKASI */
+body,
+.game-shell {
+  background: #f7f5e9 !important;
+  color: #53685c !important;
+}
+
+/* HEADER */
+.game-topbar {
+  background: #fffdf5 !important;
+  border-bottom: 2px solid #dce9dc !important;
+  color: #53685c !important;
+}
+
+.game-brand,
+.game-brand strong {
+  color: #53685c !important;
+}
+
+.game-brand small {
+  color: #91a99a !important;
+}
+
+/* PANEL DAN KARTU */
+.player-hud,
+.hud-stat,
+.home-quest-panel,
+.rpg-tool-panel,
+.world-status-bar span {
+  background: #fffdf5 !important;
+  border-color: #dce9dc !important;
+  color: #53685c !important;
+}
+
+.rpg-tool-panel h3,
+.rpg-page-heading h1 {
+  color: #53685c !important;
+  text-shadow: none !important;
+}
+
+.rpg-page-heading p {
+  color: #91a99a !important;
+}
+
+/* TOMBOL */
+button,
+.btn,
+.game-button {
+  background: #c9e8d5 !important;
+  color: #496653 !important;
+  border-color: #a9d4b8 !important;
+}
+
+button:hover,
+.btn:hover,
+.game-button:hover {
+  background: #b5dfc5 !important;
+}
+
+/* PETA */
+.island-map,
+.rpg-island-map {
+  background: linear-gradient(
+    135deg,
+    #bdeee5,
+    #d8f4ec 48%,
+    #c8eaf5
+  ) !important;
+  border-color: #fffdf5 !important;
+}
+
+/* ENAM PULAU */
+.island-node,
+.island-node.island-1 {
+  background: linear-gradient(145deg, #d8f3dc, #a8dfc1) !important;
+}
+
+.island-node.island-2 {
+  background: linear-gradient(145deg, #ffe1cf, #ffc5a8) !important;
+}
+
+.island-node.island-3 {
+  background: linear-gradient(145deg, #fff3bd, #f8df87) !important;
+}
+
+.island-node.island-4 {
+  background: linear-gradient(145deg, #d7efff, #a9d9f5) !important;
+}
+
+.island-node.island-5 {
+  background: linear-gradient(145deg, #e2f0c8, #c4dfa0) !important;
+}
+
+.island-node.island-6 {
+  background: linear-gradient(145deg, #fff0d5, #f5d6a6) !important;
+}
+
+/* STATUS PULAU */
+.island-node.completed {
+  background: linear-gradient(145deg, #fff3bd, #f8df87) !important;
+}
+
+.island-node.locked {
+  background: linear-gradient(145deg, #e4e9e5, #cbd8d0) !important;
+  filter: none !important;
+}
+
+/* TEKS PETA */
+.island-node,
+.island-name,
+.island-status,
+.island-number {
+  color: #52645b !important;
+}
+
+.island-status,
+.island-number {
+  background: #fffdf5 !important;
+}
+
+/* DEKORASI */
+.map-sun {
+  background: #ffe9a9 !important;
+}
+
+.map-cloud {
+  color: #fffdf5 !important;
+}
+
+.map-water-label {
+  color: #5d9e9b !important;
+}
+
