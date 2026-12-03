@@ -1876,3 +1876,474 @@ span {
   }
 }
 
+/* ==========================================
+   PRIMEQUEST - PASTEL FANTASY ADVENTURE
+   TEMA UTAMA SELURUH APLIKASI
+========================================== */
+
+:root {
+  --pastel-mint: #B9E4D5;
+  --pastel-peach: #F8D9C5;
+  --pastel-butter: #F8E8A8;
+  --pastel-blue: #C8E2F5;
+  --pastel-cream: #FFF4DF;
+  --pastel-sand: #B99B83;
+  --pastel-ink: #66564B;
+  --pastel-muted: #8D8176;
+  --pastel-white: #FFFCF5;
+  --pastel-green: #8FC7A9;
+}
+
+/* LATAR UTAMA */
+
+html,
+body {
+  background: var(--pastel-cream) !important;
+  color: var(--pastel-ink) !important;
+}
+
+.game-shell {
+  background:
+    radial-gradient(circle at 10% 15%, #B9E4D555 0 3px, transparent 4px),
+    radial-gradient(circle at 85% 35%, #F8D9C555 0 3px, transparent 4px),
+    var(--pastel-cream) !important;
+  color: var(--pastel-ink) !important;
+}
+
+.game-screen {
+  color: var(--pastel-ink);
+}
+
+.game-footer {
+  color: var(--pastel-muted) !important;
+  border-color: #E8DCCB !important;
+}
+
+/* NAVIGASI */
+
+.game-topbar {
+  background: var(--pastel-white) !important;
+  border-bottom: 2px solid #E9DCCB !important;
+  box-shadow: 0 5px 20px #9D8C7418 !important;
+}
+
+.game-brand {
+  color: var(--pastel-ink) !important;
+}
+
+.game-brand strong {
+  color: #668F7D !important;
+}
+
+.game-brand small {
+  color: var(--pastel-muted) !important;
+}
+
+.brand-crystal {
+  background: linear-gradient(145deg, var(--pastel-butter), var(--pastel-peach)) !important;
+  color: #80664F !important;
+  box-shadow: none !important;
+}
+
+.hud-avatar {
+  background: var(--pastel-mint) !important;
+  border-color: #A6CEB8 !important;
+}
+
+.hud-player strong,
+.hud-player small {
+  color: var(--pastel-ink) !important;
+}
+
+.hud-stat {
+  background: var(--pastel-butter) !important;
+  border-color: #E7D69C !important;
+  color: #796344 !important;
+}
+
+/* BERANDA */
+
+.rpg-home {
+  color: var(--pastel-ink);
+}
+
+.game-tag {
+  color: #829F88 !important;
+}
+
+.home-story h1 {
+  color: #668F7D !important;
+  text-shadow: none !important;
+}
+
+.home-story h1 span {
+  color: #D69D79 !important;
+}
+
+.home-story > p {
+  color: #887B70 !important;
+}
+
+.home-player-card {
+  background: var(--pastel-white) !important;
+  border: 2px solid #D9E9DC !important;
+  box-shadow: 0 7px 20px #9D8C7418 !important;
+}
+
+.home-player-card small,
+.home-player-card span {
+  color: var(--pastel-muted) !important;
+}
+
+.home-player-card h3 {
+  color: #668F7D !important;
+}
+
+.home-actions .gold-button {
+  background: linear-gradient(145deg, #F8E8A8, #F4D78E) !important;
+  color: #765D43 !important;
+  border-color: #E6CD8C !important;
+  box-shadow: 0 4px 0 #D9BE7E !important;
+}
+
+.home-actions .dark-button {
+  background: linear-gradient(145deg, #DCCFED, #C8D9ED) !important;
+  color: #665C78 !important;
+  border-color: #C4B6D9 !important;
+}
+
+.home-achievements {
+  color: #887B70 !important;
+}
+
+/* ILUSTRASI DUNIA BERANDA */
+
+.home-world {
+  background:
+    radial-gradient(circle at 80% 20%, #FFF0B8 0 8%, transparent 8.5%),
+    linear-gradient(160deg, #C8E2F5, #B9E4D5 65%, #F8D9C5) !important;
+  border: 3px solid #FFFDF5 !important;
+  box-shadow: 0 12px 30px #9D8C7425 !important;
+}
+
+.world-moon {
+  background: #F8E8A8 !important;
+  box-shadow: 0 0 35px #F8E8A877 !important;
+}
+
+.world-mountain {
+  border-bottom-color: #A9CBB9 !important;
+}
+
+.mountain-b {
+  border-bottom-color: #91B9B0 !important;
+}
+
+.world-title {
+  color: #FFFDF5 !important;
+}
+
+.home-stars {
+  color: #FFF4DF !important;
+}
+
+.home-quest-panel {
+  background: linear-gradient(120deg, #D7EDE2, #F8E8C9) !important;
+  border: 2px solid #FFFDF5 !important;
+  box-shadow: 0 8px 22px #9D8C7418 !important;
+}
+
+.home-quest-panel small,
+.home-quest-panel h2,
+.home-quest-panel p,
+.quest-progress {
+  color: #766B5E !important;
+}
+
+/* TOMBOL UMUM */
+
+.game-button {
+  border-color: #D8C6AE !important;
+}
+
+.blue-button {
+  background: linear-gradient(145deg, #C8E2F5, #A9CDE5) !important;
+  color: #536D80 !important;
+  border-color: #B3D4E9 !important;
+}
+
+.dark-button {
+  background: linear-gradient(145deg, #DCCFED, #C8D9ED) !important;
+  color: #665C78 !important;
+  border-color: #C4B6D9 !important;
+}
+
+/* JUDUL DAN KARTU HALAMAN */
+
+.rpg-page-heading h1,
+.map-heading h1 {
+  color: #668F7D !important;
+  text-shadow: none !important;
+}
+
+.rpg-page-heading p,
+.map-heading p {
+  color: #887B70 !important;
+}
+
+.rpg-guide-card {
+  background: var(--pastel-white) !important;
+  border: 1px solid #E8DCCB !important;
+  box-shadow: 0 7px 20px #9D8C7418 !important;
+}
+
+.rpg-guide-card h3 {
+  color: #668F7D !important;
+}
+
+.rpg-guide-card p {
+  color: #887B70 !important;
+}
+
+/* PETA DUNIA */
+
+.rpg-island-map,
+.island-map {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 5px solid #FFFDF5 !important;
+  border-radius: 28px !important;
+  background:
+    radial-gradient(circle at 18% 20%, #F8E8A8 0 7%, transparent 7.5%),
+    radial-gradient(circle at 80% 76%, #F8D9C5 0 9%, transparent 9.5%),
+    linear-gradient(145deg, #C8E2F5, #B9E4D5 75%, #D9EDE4) !important;
+  box-shadow: 0 12px 30px #819F9A30 !important;
+}
+
+/* Pulau level */
+
+.island-node {
+  border-radius: 58% 42% 62% 38% / 42% 56% 44% 58% !important;
+  background: linear-gradient(145deg, #D5F0DF, #A9DCC0) !important;
+  color: #5B7867 !important;
+  box-shadow:
+    0 9px 0 #91BDA2,
+    0 14px 20px #617F7030,
+    inset 0 5px 10px #FFFFFF88 !important;
+}
+
+.island-node.completed {
+  background: linear-gradient(145deg, #FFF1BC, #F3D58E) !important;
+  color: #806943 !important;
+  box-shadow:
+    0 9px 0 #D9BD7D,
+    0 14px 20px #9B805030 !important;
+}
+
+.island-node.locked {
+  background: linear-gradient(145deg, #E4E9E5, #C9D8D2) !important;
+  color: #71857C !important;
+  box-shadow:
+    0 9px 0 #B1C5BB,
+    0 14px 20px #71857C25 !important;
+  filter: none !important;
+}
+
+.island-node::before {
+  border-color: #FFFFFF99 !important;
+}
+
+.island-number {
+  background: #FFF4DF !important;
+  color: #806B53 !important;
+}
+
+.island-status {
+  background: #FFFDF5 !important;
+  color: #718F7B !important;
+}
+
+.island-node.completed .island-status {
+  color: #967343 !important;
+}
+
+.island-node.locked .island-status {
+  color: #81928A !important;
+}
+
+/* Hiasan peta */
+
+.map-sun {
+  background: #F8E8A8 !important;
+  box-shadow: 0 0 40px #F8E8A866 !important;
+}
+
+.map-cloud {
+  color: #FFFDF5 !important;
+}
+
+.map-compass {
+  background: #FFFDF5 !important;
+  color: #789A89 !important;
+}
+
+.map-route {
+  opacity: .8 !important;
+}
+
+.map-water-label {
+  color: #FFFFFFD9 !important;
+}
+
+.map-legend {
+  color: #718F7B !important;
+}
+
+.legend-open {
+  background: #8FC7A9 !important;
+}
+
+.legend-done {
+  background: #E8C979 !important;
+}
+
+.legend-lock {
+  background: #B8C9C1 !important;
+}
+
+.world-status-bar span {
+  background: #FFFDF5 !important;
+  border-color: #D9E9DC !important;
+  color: #668F7D !important;
+}
+
+.rpg-tool-panel {
+  background: #FFFDF5 !important;
+  border-color: #E8DCCB !important;
+}
+
+.rpg-tool-panel h3 {
+  color: #668F7D !important;
+}
+
+/* HALAMAN MATERI DAN LATIHAN */
+
+.story-background {
+  background: linear-gradient(145deg, #C8E2F5, #B9E4D5) !important;
+  border-color: #FFFDF5 !important;
+}
+
+.story-location-name {
+  color: #668F7D !important;
+}
+
+.character-dialog,
+.story-quest-box {
+  background: #FFFDF5 !important;
+  border-color: #E8DCCB !important;
+}
+
+.dialog-name,
+.story-quest-box h1 {
+  color: #668F7D !important;
+}
+
+.dialog-content p,
+.story-quest-box > p {
+  color: #887B70 !important;
+}
+
+.character-portrait {
+  background: #F8D9C5 !important;
+  border-color: #E8C3AA !important;
+}
+
+.lesson-card,
+.question-card,
+.result-card,
+.sieve-card,
+.info-card {
+  background: #FFFDF5 !important;
+  border-color: #E8DCCB !important;
+  color: #66564B !important;
+}
+
+.lesson-card h2,
+.question-card h2,
+.result-card h1,
+.sieve-card label,
+.info-card h3 {
+  color: #668F7D !important;
+}
+
+.lesson-card p,
+.info-card p {
+  color: #887B70 !important;
+}
+
+.lesson-tip {
+  background: #FFF3D5 !important;
+  border-color: #F0DDAA !important;
+  color: #8A754F !important;
+}
+
+.answer-option {
+  background: #FFFDF5 !important;
+  border-color: #E8DCCB !important;
+  color: #66564B !important;
+}
+
+.answer-option.selected {
+  background: #FFF3D5 !important;
+  border-color: #E6CD8C !important;
+}
+
+.answer-option.correct {
+  background: #E6F4E9 !important;
+  border-color: #A9D5B5 !important;
+}
+
+.answer-option.wrong {
+  background: #FCE9E2 !important;
+  border-color: #E9B9A9 !important;
+}
+
+.progress-track,
+.mission-progress {
+  background: #E8E3D8 !important;
+}
+
+.progress-track div,
+.mission-progress div {
+  background: linear-gradient(90deg, #B9E4D5, #E8D28D) !important;
+}
+
+/* RESPONSIF - TATA LETAK TETAP */
+
+@media (max-width: 760px) {
+  .rpg-home {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-world {
+    width: 100%;
+  }
+}
+
+@media (max-width: 440px) {
+  .home-story h1 {
+    font-size: clamp(32px, 9vw, 42px);
+  }
+
+  .home-actions {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .home-actions button {
+    max-width: 100%;
+  }
+}
+
