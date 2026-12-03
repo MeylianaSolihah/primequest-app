@@ -2110,4 +2110,55 @@ span {
     font-size: 8px;
   }
 }
+/* ===== PRIMEQUEST PASTEL COLOR FIX ===== */
 
+/* Warna dasar laut */
+.island-map,
+.rpg-island-map {
+    background: linear-gradient(
+        135deg,
+        #bdeee5 0%,
+        #d8f4ec 45%,
+        #c8eaf5 100%
+    ) !important;
+}
+
+/* Pulau level 1 - Mint */
+.island-node.island-1 {
+    background: linear-gradient(145deg, #d8f3dc, #a8dfc1) !important;
+}
+
+/* Pulau level 2 - Peach */
+.island-node.island-2 {
+    background: linear-gradient(145deg, #ffe1cf, #ffc5a8) !important;
+}
+
+/* Pulau level 3 - Butter yellow */
+.island-node.island-3 {
+    background: linear-gradient(145deg, #fff3bd, #f8df87) !important;
+}
+
+/* Pulau level 4 - Baby blue */
+.island-node.island-4 {
+    background: linear-gradient(145deg, #d7efff, #a9d9f5) !important;
+}
+
+/* Pulau level 5 - Soft green */
+.island-node.island-5 {
+    background: linear-gradient(145deg, #e2f0c8, #c4dfa0) !important;
+}
+
+/* Pulau level 6 - Cream */
+.island-node.island-6 {
+    background: linear-gradient(145deg, #fff0d5, #f5d6a6) !important;
+}
+
+/* Teks tetap jelas */
+.island-node {
+    color: #52645b !important;
+}
+
+/* Hilangkan nuansa ungu pada dekorasi */
+.map-water-label {
+    color: #5d9e9b !important;
+}
