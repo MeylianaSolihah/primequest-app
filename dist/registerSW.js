@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/primequest-app/sw.js', { scope: '/primequest-app/' })})}
