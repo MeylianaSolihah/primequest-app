@@ -1,0 +1,71 @@
+﻿========== FUNGSI POHON FAKTOR ==========
+data-action="factor">ðŸŒ³ Pohon Faktor</button>
+      <button class="game-button dark-button" data-action="home">â† Beranda</button>
+    </section>
+  `;
+}
+
+// ==========================================
+// CERITA SEBELUM MEMASUKI LEVEL
+// ==========================================
+
+function storyView() {
+  const l = level();
+  const g = guardian();
+
+  return `
+    <section class="story-scene">
+      <div class="story-background">
+        <div class="story-stars">âœ¦ã€€âœ§ã€€âœ¦ã€€âœ§ã€€âœ¦</div>
+        <div class="story-location">${l.icon}</div>
+        <div class="story-location-name">${l.place.toUpperCase()}</
+factor-leaf
+factor-branch
+factor-parent
+factor-children
+     <div class="sieve-control">
+        <input type="number" id="factorInput" min="2" max="500" value="${factorNumber}">
+        <button class="game-button blue-button" data-action="factor-update">BUAT POHON</button>
+      </div>
+
+      <div class="factor-tree
+
+========== CSS PETA DAN TAMPILAN AWAL ==========
+game-shell
+game-topbar
+rpg-home
+home-character
+home-story
+home-story
+home-actions,
+.center-actions,
+.result-actions,
+.question-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin: 22px 0;
+}
+home-world
+island-map
+
+
+.map-route
+island-node
+island-node
+island-node
+island-node
+game-shell
+game-topbar
+rpg-home
+home-world
+island-map
+island-node
+island-map
+island-node
+home-actions .game-button,
+  .center-actions .game-button {
+    width: 100%;
+  }

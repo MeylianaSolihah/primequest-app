@@ -1,0 +1,90 @@
+﻿========== POHON FAKTOR MAIN.JS ==========
+      <div class="factor-parent">${n}</div>
+      <div class="factor-children">
+        ${factorTreeView(divisor)}
+        ${factorTreeView(n / divisor)}
+      </div>
+    </div>
+  `;
+}
+
+function factorView() {
+  const factors = [];
+  let remaining = factorNumber;
+
+  for (let p = 2; p <= remaining; p++) {
+    while (remaining % p === 0) {
+      factors.push(p);
+      remaining /= p;
+    }
+  }
+
+  return `
+    <section class="rpg-page-heading">
+      <div class="game-tag">ANCIENT TREE OF FACTORS</div>
+      <h1>ðŸŒ³ Pohon Faktor</h1>
+      <p>Temukan susunan faktor prima dari sebuah bilangan.</p>
+    </section>
+
+    <article class="ancient-book tool-book">
+      <label for="factorInput">Masukkan bilangan (2â€“500)</label>
+      <div class="sieve-control">
+        <input type="number" id="factorInput" min="2" max="500" value="${factorNumber}">
+        <button class="game-button blue-button" data-action="factor-update">BUAT POHON</button>
+      </div>
+
+      <div class="factor-tree">
+        ${factorTreeView(factorNumber)}
+      </div>
+
+      <div class="sieve-result">
+        <strong>âœ¨ Faktorisasi prima:</strong>
+        <p>${factorNumber} = ${factors.join(' Ã— ')}</p>
+      </div>
+    </article>
+
+    <div class="center-actions">
+      <button class="game-button dark-button" data-action="map">â† KEMBALI KE PETA</button>
+    </div>
+  `;
+}
+
+// ==========================================
+// EVENT LISTENER
+// ==========================================
+
+function bindEvents() {
+  document.querySelectorAll('[data-action]').forEach(el => {
+    el.addEventListener('click', () => action(el.dataset.action));
+  });
+
+  document.querySelectorAll('[data-level]').forEach(el => {
+    el.addEventListener('click', () => {
+      activeLevel = Number(el.dataset.level);
+      current = 'story';
+      render();
+    });
+  });
+
+  document.querySelectorAll('[data-answer]').forEach(el => {
+    el.addEventListener('click', () => {
+      if (!answered) {
+        chosen = Number(el.dataset.answer);
+
+========== CSS PETA DAN BERANDA ==========
+
+--- map-route|island-map|island-node|rpg-home|home-world|home-character|home-story|game-topbar ---
+  min-height: 100vh;
+}
+
+.game-topbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  margin-top: 14px;
+  background: var(--pq-paper);
+  border: 1px solid var(--pq-border);
+  border-radius: 20px;

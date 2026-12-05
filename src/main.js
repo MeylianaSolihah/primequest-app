@@ -462,7 +462,34 @@ function mapView() {
       <div class="map-cloud cloud-two">☁</div>
       <div class="map-cloud cloud-three">☁</div>
       <div class="map-compass">N<br>✦</div>
-      <div class="map-route"></div>
+      <svg class="map-route" viewBox="0 0 1000 420"
+     preserveAspectRatio="none"
+     aria-hidden="true">
+  <defs>
+    <marker id="route-arrow"
+            markerWidth="8"
+            markerHeight="8"
+            refX="6"
+            refY="3"
+            orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#fff0bd"/>
+    </marker>
+  </defs>
+
+  <g fill="none"
+     stroke="#fff0bd"
+     stroke-width="5"
+     stroke-dasharray="10 9"
+     stroke-linecap="round"
+     marker-end="url(#route-arrow)">
+
+    <path d="M120 277 Q190 190 290 155"/>
+    <path d="M290 155 Q380 190 470 277"/>
+    <path d="M470 277 Q560 190 650 151"/>
+    <path d="M650 151 Q750 180 820 260"/>
+    <path d="M820 260 Q900 180 880 71"/>
+  </g>
+</svg>
 
       ${levelData.map((l, index) => {
         const unlocked = l.id <= state.unlocked;

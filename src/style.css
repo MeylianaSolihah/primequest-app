@@ -922,3 +922,1353 @@ footer span {
     font-size: 17px;
   }
 }
+
+/* ==========================================
+   PRIMEQUEST RPG - RESTORE MAIN DESIGN
+   Pastel Fantasy Theme
+========================================== */
+
+:root {
+  --pq-cream: #fff9ec;
+  --pq-paper: #fffdf6;
+  --pq-mint: #b9dfc5;
+  --pq-green: #579b78;
+  --pq-dark: #355746;
+  --pq-peach: #f2bd9b;
+  --pq-yellow: #ffe5a0;
+  --pq-blue: #b9ddec;
+  --pq-border: #e4dfc9;
+  --pq-shadow: 0 12px 30px #496b5018;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 5%, #e6f3e6 0, transparent 28%),
+    radial-gradient(circle at 90% 30%, #fcebdc 0, transparent 25%),
+    var(--pq-cream);
+  color: var(--pq-dark);
+  font-family: 'DM Sans', sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* KERANGKA UTAMA */
+
+.game-shell {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.game-topbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  margin-top: 14px;
+  background: var(--pq-paper);
+  border: 1px solid var(--pq-border);
+  border-radius: 20px;
+  box-shadow: var(--pq-shadow);
+}
+
+.game-brand {
+  border: 0;
+  background: transparent;
+  color: var(--pq-dark);
+  font: 700 24px 'Fredoka', sans-serif;
+}
+
+.player-hud {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.hud-player,
+.hud-stat {
+  padding: 9px 13px;
+  border-radius: 30px;
+  background: #edf5e9;
+  color: var(--pq-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.game-screen {
+  padding: 25px 0 45px;
+}
+
+/* BERANDA */
+
+.rpg-home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 28px;
+  min-height: 570px;
+  padding: 30px 0;
+}
+
+.home-character {
+  position: relative;
+  z-index: 2;
+}
+
+.home-story {
+  max-width: 540px;
+  line-height: 1.8;
+  color: #748477;
+}
+
+.home-story h1 {
+  font: 700 clamp(38px, 5vw, 62px)/1.1 'Fredoka', sans-serif;
+  color: var(--pq-dark);
+  margin: 15px 0;
+}
+
+.game-tag {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: #e6f3e6;
+  color: #56866a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-player-card {
+  margin-top: 24px;
+  padding: 18px;
+  background: var(--pq-paper);
+  border: 1px solid var(--pq-border);
+  border-radius: 18px;
+  box-shadow: var(--pq-shadow);
+}
+
+.home-player-card h3 {
+  font-family: 'Fredoka', sans-serif;
+  margin: 5px 0;
+}
+
+.home-actions,
+.center-actions,
+.result-actions,
+.question-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin: 22px 0;
+}
+
+.home-achievements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.home-achievements span {
+  padding: 9px 13px;
+  border-radius: 30px;
+  background: #fff0d8;
+  color: #806746;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ILUSTRASI DUNIA */
+
+.home-world {
+  min-height: 390px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 35px;
+  background: linear-gradient(150deg, #d9eee5, #eaf3db 60%, #f9e6c6);
+  box-shadow: var(--pq-shadow);
+}
+
+.world-moon {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  top: 35px;
+  right: 65px;
+  border-radius: 50%;
+  background: var(--pq-yellow);
+  box-shadow: 0 0 0 15px #ffe5a044;
+}
+
+.world-cloud {
+  position: absolute;
+  font-size: 48px;
+  color: white;
+  opacity: .9;
+}
+
+.cloud-a {
+  top: 70px;
+  left: 40px;
+}
+
+.cloud-b {
+  top: 145px;
+  right: 35px;
+}
+
+.world-mountain {
+  position: absolute;
+  bottom: 65px;
+  width: 0;
+  height: 0;
+  border-left: 110px solid transparent;
+  border-right: 110px solid transparent;
+  border-bottom: 150px solid #a9cbb0;
+}
+
+.mountain-a {
+  left: 5%;
+}
+
+.mountain-b {
+  right: 2%;
+  border-bottom-color: #c2d8ad;
+}
+
+.world-island {
+  position: absolute;
+  bottom: 48px;
+  left: 18%;
+  width: 65%;
+  height: 43%;
+  display: grid;
+  place-items: center;
+  border-radius: 48% 48% 35% 35%;
+  background: linear-gradient(145deg, #b9dfc5, #75b994);
+  box-shadow: inset 0 -15px #579b78, 0 20px #a5cbd0;
+  font-size: 65px;
+}
+
+.world-castle {
+  position: absolute;
+  bottom: 125px;
+  left: 43%;
+  font-size: 85px;
+  z-index: 2;
+}
+
+.world-crystal {
+  position: absolute;
+  right: 16%;
+  bottom: 105px;
+  font-size: 36px;
+  z-index: 3;
+}
+
+.world-title {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font: 700 13px 'Fredoka', sans-serif;
+  letter-spacing: 3px;
+  color: var(--pq-dark);
+}
+
+/* TOMBOL */
+
+.game-button {
+  border: 0;
+  border-radius: 13px;
+  padding: 13px 19px;
+  font-weight: 800;
+  transition: .2s ease;
+  box-shadow: 0 4px 0 #00000012;
+}
+
+.game-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  filter: brightness(1.03);
+}
+
+.game-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.gold-button {
+  background: linear-gradient(135deg, #ffe5a0, #f3c979);
+  color: #70552d;
+}
+
+.dark-button {
+  background: #547764;
+  color: white;
+}
+
+.blue-button {
+  background: #b9ddec;
+  color: #365e70;
+}
+
+/* JUDUL HALAMAN */
+
+.rpg-page-heading {
+  text-align: center;
+  margin: 35px auto 25px;
+  max-width: 720px;
+}
+
+.rpg-page-heading h1 {
+  font: 700 clamp(30px, 4vw, 45px) 'Fredoka', sans-serif;
+  color: var(--pq-dark);
+  margin: 13px 0;
+}
+
+.rpg-page-heading p {
+  color: #7c8d7d;
+  line-height: 1.7;
+}
+
+.world-status-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.world-status-bar span {
+  padding: 10px 15px;
+  background: white;
+  border: 1px solid var(--pq-border);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* PETA ENAM WILAYAH */
+
+.island-map {
+  height: 590px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+  border: 5px solid #fffdf4;
+  background:
+    radial-gradient(ellipse at 25% 35%, #bce3d8 0 9%, transparent 10%),
+    radial-gradient(ellipse at 75% 70%, #bce3d8 0 8%, transparent 9%),
+    linear-gradient(145deg, #a9d9dc, #83c3d0 55%, #b8e0d5);
+  box-shadow: var(--pq-shadow);
+}
+
+.map-sun {
+  position: absolute;
+  top: 35px;
+  right: 12%;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: var(--pq-yellow);
+  box-shadow: 0 0 0 13px #ffe5a044;
+}
+
+.map-cloud {
+  position: absolute;
+  color: white;
+  font-size: 48px;
+  opacity: .8;
+}
+
+.cloud-one {
+  top: 12%;
+  left: 30%;
+}
+
+.cloud-two {
+  top: 55%;
+  right: 8%;
+}
+
+.cloud-three {
+  top: 35%;
+  left: 55%;
+}
+
+.map-compass {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #fffdf0dd;
+  text-align: center;
+  font-weight: 800;
+  color: #64836d;
+  z-index: 3;
+}
+
+.map-route {
+  position: absolute;
+  inset: 12% 8%;
+  border: 5px dashed #fff0bd;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-radius: 45%;
+  transform: rotate(-12deg);
+  opacity: .9;
+}
+
+.island-node {
+  position: absolute;
+  left: var(--island-x);
+  top: var(--island-y);
+  transform: translate(-50%, -50%);
+  width: clamp(110px, 14%, 155px);
+  min-height: 125px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 4px solid #fff8df;
+  border-radius: 42% 48% 38% 45%;
+  background: linear-gradient(145deg, #c7e6b8, #8ec69c);
+  color: #365b43;
+  box-shadow: 0 9px 0 #639c77, 0 14px 22px #315b4c30;
+  z-index: 2;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.island-node:hover:not(:disabled) {
+  transform: translate(-50%, -55%) scale(1.05);
+}
+
+.island-node.locked {
+  background: linear-gradient(145deg, #e5e5d8, #c9d2c5);
+  box-shadow: 0 8px 0 #9da99a;
+  filter: saturate(.65);
+}
+
+.island-node.completed {
+  background: linear-gradient(145deg, #ffe7a8, #f2bd9b);
+  box-shadow: 0 8px 0 #d4a76e;
+}
+
+.island-number {
+  position: absolute;
+  top: 5px;
+  left: 12px;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fffdf4;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.island-art {
+  font-size: 35px;
+}
+
+.island-name {
+  font: 700 12px 'Fredoka', sans-serif;
+  text-align: center;
+}
+
+.island-status {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.map-ship,
+.map-treasure,
+.map-player-marker {
+  position: absolute;
+  z-index: 3;
+  font-size: 35px;
+}
+
+.map-ship {
+  left: 47%;
+  bottom: 10%;
+}
+
+.map-treasure {
+  right: 5%;
+  bottom: 12%;
+}
+
+.map-player-marker {
+  left: 4%;
+  bottom: 12%;
+}
+
+.map-water-label {
+  position: absolute;
+  bottom: 20px;
+  left: 30%;
+  color: #39758a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin: 20px 0;
+  color: #718176;
+  font-size: 12px;
+}
+
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.map-legend i {
+  width: 11px;
+  height: 11px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.legend-open {
+  background: #91c99e;
+}
+
+.legend-done {
+  background: #f0c77b;
+}
+
+.legend-lock {
+  background: #b9c1b7;
+}
+
+.rpg-tool-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 22px;
+  background: var(--pq-paper);
+  border: 1px solid var(--pq-border);
+  border-radius: 20px;
+}
+
+.rpg-tool-panel h3 {
+  width: 100%;
+  text-align: center;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* KARTU DAN MATERI */
+
+.ancient-book,
+.story-quest-box,
+.battle-question,
+.home-quest-panel,
+.rpg-guide-card {
+  background: var(--pq-paper);
+  border: 1px solid var(--pq-border);
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: var(--pq-shadow);
+}
+
+.ancient-book {
+  max-width: 850px;
+  margin: 22px auto;
+  position: relative;
+}
+
+.ancient-book h2 {
+  font-family: 'Fredoka', sans-serif;
+  color: var(--pq-dark);
+}
+
+.ancient-book p {
+  color: #6e806f;
+  line-height: 1.8;
+}
+
+.book-ribbon {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #fff0d4;
+  color: #8a7044;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.book-tip {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 14px;
+  background: #eaf4e8;
+}
+
+.book-decoration {
+  float: right;
+  color: #e6bd6e;
+  font-size: 30px;
+}
+
+/* DIALOG KARAKTER */
+
+.character-dialog {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  max-width: 850px;
+  margin: 22px auto;
+  padding: 18px;
+  background: #fffdf6;
+  border: 1px solid var(--pq-border);
+  border-radius: 20px;
+  box-shadow: var(--pq-shadow);
+}
+
+.character-portrait {
+  flex: 0 0 75px;
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  background: #e7f2df;
+  font-size: 42px;
+}
+
+.dialog-content {
+  line-height: 1.6;
+}
+
+.dialog-name {
+  font: 700 18px 'Fredoka', sans-serif;
+  color: var(--pq-green);
+}
+
+/* CERITA DAN MISI */
+
+.story-scene,
+.battle-scene,
+.victory-scene {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.story-background {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #d9eee5, #f8e9c9);
+}
+
+.story-location {
+  font-size: 75px;
+}
+
+.story-location-name {
+  font: 700 15px 'Fredoka', sans-serif;
+  letter-spacing: 3px;
+}
+
+.story-stars,
+.victory-sparkles {
+  color: #d6ad5c;
+  letter-spacing: 7px;
+}
+
+.story-quest-box {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.story-quest-box h1 {
+  font: 700 32px 'Fredoka', sans-serif;
+}
+
+.quest-reward-preview {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.battle-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #e9f3e5;
+  border-radius: 15px;
+  font-weight: 800;
+}
+
+.battle-arena {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 15px;
+  margin: 18px 0;
+}
+
+.battle-guardian,
+.battle-message {
+  padding: 18px;
+  background: white;
+  border: 1px solid var(--pq-border);
+  border-radius: 18px;
+}
+
+.guardian-avatar {
+  font-size: 48px;
+}
+
+.battle-message {
+  line-height: 1.6;
+}
+
+.battle-progress {
+  margin: 20px 0;
+}
+
+.battle-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.mission-progress {
+  height: 10px;
+  margin-top: 9px;
+  border-radius: 20px;
+  background: #e6eadf;
+  overflow: hidden;
+}
+
+.mission-progress div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #83c99c, #f0cf83);
+}
+
+.battle-question {
+  margin-top: 20px;
+}
+
+.battle-question h2 {
+  font: 600 24px 'Fredoka', sans-serif;
+}
+
+.answer-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.answer-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  text-align: left;
+  border: 2px solid #e5e8dc;
+  border-radius: 14px;
+  background: white;
+  color: var(--pq-dark);
+  font-weight: 700;
+}
+
+.answer-option.selected {
+  border-color: #75b994;
+  background: #eaf5e9;
+}
+
+.answer-option.correct {
+  border-color: #83c99c;
+  background: #e5f5e7;
+}
+
+.answer-option.wrong {
+  border-color: #e7a58c;
+  background: #fff0e8;
+}
+
+.option-letter {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  border-radius: 9px;
+  background: #f6e8c9;
+}
+
+.rpg-feedback {
+  padding: 15px;
+  border-radius: 14px;
+  line-height: 1.6;
+}
+
+.rpg-feedback.good {
+  background: #e7f5e8;
+  color: #39734e;
+}
+
+.rpg-feedback.oops {
+  background: #fff0e8;
+  color: #9a634c;
+}
+
+/* HADIAH */
+
+.victory-scene {
+  padding: 35px;
+  text-align: center;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #fff9e9, #e8f3e6);
+}
+
+.victory-trophy {
+  font-size: 85px;
+}
+
+.victory-scene h1 {
+  font: 700 35px 'Fredoka', sans-serif;
+}
+
+.reward-chest {
+  font-size: 65px;
+  margin: 15px;
+}
+
+.reward-panel {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.reward-panel div {
+  min-width: 120px;
+  padding: 17px;
+  border-radius: 15px;
+  background: white;
+}
+
+.reward-panel strong,
+.reward-panel span {
+  display: block;
+}
+
+.reward-panel strong {
+  font: 700 25px 'Fredoka', sans-serif;
+  color: var(--pq-green);
+}
+
+.earned-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 22px;
+}
+
+.earned-badge > span {
+  font-size: 42px;
+}
+
+/* PETUNJUK */
+
+.rpg-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.rpg-guide-card > span {
+  font-size: 35px;
+}
+
+.rpg-guide-card h3 {
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* SIMULASI DAN POHON FAKTOR */
+
+.tool-book label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 800;
+}
+
+.sieve-control {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sieve-control input {
+  flex: 1;
+  min-width: 100px;
+  padding: 12px;
+  border: 1px solid var(--pq-border);
+  border-radius: 12px;
+  font: inherit;
+}
+
+.number-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.number-cell {
+  padding: 12px 5px;
+  text-align: center;
+  border-radius: 10px;
+  background: #edf3e8;
+  font-weight: 800;
+}
+
+.number-cell.prime {
+  background: #d8edda;
+  color: #39734e;
+}
+
+.number-cell.eliminated {
+  background: #f7e4d8;
+  color: #9b705c;
+  text-decoration: line-through;
+}
+
+.sieve-result {
+  margin: 20px 0;
+  padding: 16px;
+  border-radius: 15px;
+  background: #edf5e9;
+  line-height: 1.7;
+}
+
+/* POHON FAKTOR */
+
+.factor-tree {
+  width: 100%;
+  overflow-x: auto;
+  padding: 35px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.factor-branch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 0 12px;
+  flex-shrink: 0;
+}
+
+.factor-parent {
+  min-width: 62px;
+  min-height: 48px;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  background: var(--pq-yellow);
+  border: 2px solid #dfc47f;
+  color: #685238;
+  font: 700 21px 'Fredoka', sans-serif;
+  box-shadow: 0 4px 0 #d9bd83;
+  position: relative;
+  z-index: 2;
+}
+
+.factor-children {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 22px;
+  position: relative;
+  padding-top: 38px;
+}
+
+.factor-children::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 20px;
+  top: 0;
+  left: 50%;
+  background: #c5a66b;
+}
+
+.factor-children > .factor-branch::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 20px;
+  top: -38px;
+  left: 50%;
+  background: #c5a66b;
+}
+
+.factor-children > .factor-branch::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: calc(50% + 11px);
+  top: -20px;
+  right: 50%;
+  background: #c5a66b;
+}
+
+.factor-children > .factor-branch:last-child::after {
+  left: 50%;
+  right: auto;
+}
+
+.factor-leaf {
+  min-width: 75px;
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border-radius: 14px;
+  background: #dff1d9;
+  border: 2px solid #a8d3a6;
+  color: #426c4c;
+  font: 700 20px 'Fredoka', sans-serif;
+  box-shadow: 0 4px 0 #b5d7ae;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.factor-leaf small {
+  font: 700 10px 'DM Sans', sans-serif;
+  white-space: nowrap;
+}
+
+/* FOOTER */
+
+.game-footer {
+  padding: 25px;
+  text-align: center;
+  color: #839285;
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .game-shell {
+    width: 94%;
+  }
+
+  .game-topbar {
+    padding: 11px 13px;
+    flex-wrap: wrap;
+  }
+
+  .game-brand {
+    font-size: 19px;
+  }
+
+  .rpg-home {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .home-world {
+    min-height: 280px;
+    grid-row: 1;
+  }
+
+  .island-map {
+    height: 480px;
+  }
+
+  .island-node {
+    width: 115px;
+    min-height: 105px;
+  }
+
+  .island-art {
+    font-size: 28px;
+  }
+
+  .island-name {
+    font-size: 10px;
+  }
+
+  .battle-arena {
+    grid-template-columns: 1fr;
+  }
+
+  .rpg-guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .factor-tree {
+    justify-content: flex-start;
+  }
+
+  .factor-children {
+    gap: 10px;
+  }
+
+  .factor-branch {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .factor-parent {
+    min-width: 48px;
+    min-height: 42px;
+    padding: 9px 12px;
+    font-size: 17px;
+  }
+
+  .factor-leaf {
+    min-width: 58px;
+    padding: 10px 7px;
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 430px) {
+  .player-hud {
+    gap: 5px;
+  }
+
+  .hud-player,
+  .hud-stat {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .island-map {
+    height: 420px;
+  }
+
+  .island-node {
+    width: 94px;
+    min-height: 92px;
+    padding: 8px 4px;
+  }
+
+  .island-art {
+    font-size: 24px;
+  }
+
+  .island-name {
+    font-size: 9px;
+  }
+
+  .answer-list {
+    grid-template-columns: 1fr;
+  }
+
+  .number-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .home-actions .game-button,
+  .center-actions .game-button {
+    width: 100%;
+  }
+}
+
+/* =====================================
+   PERBAIKAN POHON FAKTOR PRIMEQUEST
+   ===================================== */
+
+.factor-tree {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 45px 24px 35px;
+  box-sizing: border-box;
+}
+
+.factor-tree > .factor-branch {
+  margin: 0 auto;
+}
+
+.factor-branch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex-shrink: 0;
+  padding: 0 8px;
+}
+
+.factor-parent {
+  min-width: 54px;
+  min-height: 46px;
+  padding: 9px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border-radius: 13px;
+  background: #ffe7a8;
+  border: 2px solid #dfc47f;
+  color: #685238;
+  font-size: 19px;
+  font-weight: 700;
+  box-shadow: 0 4px 0 #d9bd83;
+  position: relative;
+  z-index: 2;
+}
+
+.factor-children {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+  padding-top: 30px;
+  margin-top: 0;
+}
+
+/* Garis turun dari angka induk */
+.factor-children::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 16px;
+  width: 2px;
+  background: #c5a66b;
+}
+
+/* Garis mendatar yang menghubungkan dua cabang */
+.factor-children::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: #c5a66b;
+}
+
+/* Garis turun menuju angka anak */
+.factor-children > .factor-branch::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  width: 2px;
+  height: 14px;
+  background: #c5a66b;
+}
+
+.factor-children > .factor-branch::after {
+  display: none;
+}
+
+.factor-leaf {
+  min-width: 65px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  border-radius: 13px;
+  background: #dff1d9;
+  border: 2px solid #a8d3a6;
+  color: #426c4c;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0 4px 0 #b5d7ae;
+  flex-shrink: 0;
+}
+
+.factor-leaf small {
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 600px) {
+  .factor-tree {
+    justify-content: flex-start;
+    padding: 40px 18px 30px;
+  }
+
+  .factor-children {
+    gap: 16px;
+  }
+
+  .factor-branch {
+    padding: 0 5px;
+  }
+
+  .factor-parent {
+    min-width: 46px;
+    min-height: 42px;
+    font-size: 17px;
+  }
+
+  .factor-leaf {
+    min-width: 55px;
+    font-size: 16px;
+    padding: 8px;
+  }
+}
+
+/* =====================================
+   AKHIR PERBAIKAN POHON FAKTOR
+   ===================================== */
+
+/* HAPUS JALUR OVAL LAMA PADA PETA */
+.island-map .map-route {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none !important;
+  border-radius: 0 !important;
+  transform: none !important;
+  opacity: 1;
+  pointer-events: none;
+  z-index: 1;
+  overflow: visible;
+}
